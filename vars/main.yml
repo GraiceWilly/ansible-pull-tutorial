@@ -1,0 +1,17 @@
+---
+
+admin_user: admin
+
+admin_group: sudo
+
+ansible_pull_repo: ""https//github.com/GraceWilly/ansible-pull-tutorial.git"
+
+managed_service: ssh
+
+packages:
+ - curl
+ - tmux                                                                                                                                                  //random package names
+ - vim
+ - wget
+
+ system_timezone: Etc/UTC
